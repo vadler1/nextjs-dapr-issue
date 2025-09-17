@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name":"dapr npm dev",
+        "type": "node-terminal",
+        "request": "launch",
+        "command": "dapr run --app-id nextjs-dapr-issue --app-port 3000 --resources-path ./dev/dapr/components -- npm run dev"
+      },
+      {
+        "name":"dapr npm start",
+        "type": "node-terminal",
+        "request": "launch",
+        "command": "dapr run --app-id nextjs-dapr-issue --app-port 3000 --resources-path ./dev/dapr/components -- npm run start"
+      }
+    ]
+  }
